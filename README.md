@@ -1,4 +1,6 @@
-## Hi there 👋
+# 我是 Calparrot 🦜
+
+信息安全专业，主用 C++，对逆向感兴趣。
 
 <!--
 **Calparrot/Calparrot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
